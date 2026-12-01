@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>George Wang — Cornell Dyson | Finance & Investing</title>
+<meta name="description" content="George (Kexuan) Wang — Applied Economics & Management student at Cornell's Dyson School, focused on investment banking and investing.">
+<meta name="theme-color" content="#F6F1E7">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23F6F1E7'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='30' font-style='italic' text-anchor='middle' fill='%237A1F1F'%3EGW%3C/text%3E%3C/svg%3E">
+<meta property="og:title" content="George Wang — Cornell Dyson">
+<meta property="og:description" content="Applied Economics & Management at Cornell. Investment banking and investing.">
+<meta property="og:image" content="profile.jpg">
+<style>
+  :root{
+    --cream:#F6F1E7;
+    --paper:#FBF8F1;
+    --ink:#1F1C17;
+    --muted:#6B6358;
+    --rule:#DDD3C2;
+    --accent:#7A1F1F;      /* deep carnelian */
+    --accent-soft:#EFE5D6;
+    --serif:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua","URW Palladio L",Georgia,serif;
+    --nav-h:60px;
+  }
+  *,*::before,*::after{box-sizing:border-box}
+  html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  body{
+    margin:0;background:var(--cream);color:var(--ink);
+    font-family:var(--serif);font-size:18px;line-height:1.6;
+    -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;
+  }
+  a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:3px}
+  img{max-width:100%;display:block}
+  .wrap{max-width:960px;margin:0 auto;padding:0 24px}
+
+  /* ---------- Sticky nav ---------- */
+  .nav{
+    position:sticky;top:0;z-index:50;
+    background:rgba(246,241,231,.94);
+    -webkit-backdrop-filter:saturate(140%) blur(8px);backdrop-filter:saturate(140%) blur(8px);
+    border-bottom:1px solid var(--rule);
+  }
+  .nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:var(--nav-h)}
+  .brand{font-size:1.15rem;letter-spacing:.02em;color:var(--ink);text-decoration:none;white-space:nowrap}
+  .links{display:flex;gap:4px;list-style:none;margin:0;padding:0}
+  .links a{
+    display:block;padding:10px 12px;color:var(--ink);text-decoration:none;
+    font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;border-radius:2px;
+  }
+  .links a:hover,.links a.active{color:var(--accent)}
+  .links a.active{box-shadow:inset 0 -1px 0 var(--accent)}
+  section{scroll-margin-top:calc(var(--nav-h) + 8px)}
+
+  /* ---------- Hero ---------- */
+  .hero{padding:72px 0 64px;border-bottom:1px solid var(--rule)}
+  .hero .wrap{display:grid;grid-template-columns:1.25fr .9fr;gap:56px;align-items:center}
+  .eyebrow{font-size:.78rem;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);margin:0 0 18px}
+  h1{font-weight:400;font-size:clamp(2.6rem,6vw,4.2rem);line-height:1.02;margin:0 0 18px;letter-spacing:-.01em}
+  .title{font-size:1.2rem;color:var(--muted);margin:0 0 28px;font-style:italic}
+  .actions{display:flex;flex-wrap:wrap;gap:12px}
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 22px;
+    border:1px solid var(--ink);color:var(--ink);text-decoration:none;
+    font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;background:transparent;
+    transition:background .2s,color .2s;
+  }
+  .btn.primary{background:var(--ink);color:var(--cream)}
+  .btn:hover{background:var(--accent);border-color:var(--accent);color:var(--cream)}
+  .portrait{
+    position:relative;justify-self:end;width:100%;max-width:340px;aspect-ratio:4/5;
+    border-radius:170px 170px 4px 4px;overflow:hidden;background:var(--accent-soft);
+    box-shadow:0 0 0 1px var(--rule),0 0 0 10px var(--paper),0 0 0 11px var(--rule);
+  }
+  .portrait img{width:100%;height:100%;object-fit:cover;object-position:50% 28%}
+  .portrait .ph{ /* placeholder if photo fails */
+    position:absolute;inset:0;display:none;align-items:center;justify-content:center;
+    font-size:4.5rem;color:var(--accent);letter-spacing:.04em;font-style:italic;
+  }
+  .portrait.noimg img{display:none}
+  .portrait.noimg .ph{display:flex}
+
+  /* ---------- Sections ---------- */
+  .sec{padding:72px 0;border-bottom:1px solid var(--rule)}
+  .sec-head{display:flex;align-items:baseline;gap:18px;margin:0 0 36px}
+  .sec-num{font-size:.8rem;letter-spacing:.2em;color:var(--accent)}
+  h2{font-weight:400;font-size:clamp(1.8rem,3.6vw,2.4rem);margin:0;letter-spacing:-.005em}
+  .sec-head::after{content:"";flex:1;height:1px;background:var(--rule);transform:translateY(-6px)}
+  .lede{font-size:1.25rem;line-height:1.65;max-width:44em;margin:0}
+  .lede + .lede{margin-top:1em}
+
+  /* Experience / education entries */
+  .entries{display:grid;gap:0}
+  .entry{display:grid;grid-template-columns:190px 1fr;gap:32px;padding:28px 0;border-top:1px solid var(--rule)}
+  .entry:first-child{border-top:0;padding-top:0}
+  .when{font-size:.85rem;letter-spacing:.06em;color:var(--muted);padding-top:4px}
+  .when .loc{display:block;font-style:italic;letter-spacing:0;margin-top:4px}
+  .org{font-size:1.3rem;margin:0;line-height:1.3}
+  .org a{color:inherit;text-decoration:none;border-bottom:1px solid var(--rule)}
+  .org a:hover{color:var(--accent);border-color:var(--accent)}
+  .role{margin:2px 0 12px;font-style:italic;color:var(--accent)}
+  .entry ul{margin:0;padding:0;list-style:none}
+  .entry li{position:relative;padding-left:22px;margin:0 0 8px}
+  .entry li::before{content:"";position:absolute;left:2px;top:.78em;width:9px;height:1px;background:var(--accent)}
+  .entry p.detail{margin:0 0 6px}
+
+  /* Skills tag grid */
+  .group-label{font-size:.78rem;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);margin:0 0 14px}
+  .tags{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:10px;list-style:none;margin:0 0 36px;padding:0}
+  .tags li{
+    background:var(--paper);border:1px solid var(--rule);padding:12px 14px;
+    font-size:.98rem;line-height:1.35;display:flex;align-items:center;min-height:52px;
+  }
+  .tags li small{display:block;color:var(--muted);font-style:italic;font-size:.82rem}
+  .tags:last-child{margin-bottom:0}
+
+  /* Contact */
+  .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:28px}
+  .card{
+    display:block;padding:24px;background:var(--paper);border:1px solid var(--rule);
+    text-decoration:none;color:var(--ink);transition:border-color .2s,transform .2s;
+  }
+  .card:hover{border-color:var(--accent);transform:translateY(-2px)}
+  .card .k{font-size:.75rem;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+  .card .v{display:block;font-size:1.2rem;margin-top:6px;color:var(--accent);word-break:break-word}
+
+  footer{padding:36px 0 48px;color:var(--muted);font-size:.85rem;text-align:center}
+  footer a{color:var(--muted)}
+  .top{display:inline-block;margin-top:8px}
+
+  /* ---------- Tablet ---------- */
+  @media (max-width:860px){
+    .hero .wrap{grid-template-columns:1fr;gap:36px}
+    .portrait{justify-self:start;max-width:260px;order:-1}
+    .entry{grid-template-columns:1fr;gap:6px}
+    .when .loc{display:inline;margin:0}
+    .when .loc::before{content:" · "}
+  }
+  /* ---------- Phone ---------- */
+  @media (max-width:640px){
+    :root{--nav-h:96px}
+    body{font-size:17px}
+    .wrap{padding:0 20px}
+    .nav .wrap{flex-direction:column;align-items:stretch;gap:0;padding-top:10px}
+    .brand{text-align:center;padding:2px 0 4px}
+    .links{
+      overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none;
+      margin:0 -20px;padding:0 6px;
+      mask-image:linear-gradient(90deg,transparent 0,#000 14px,#000 calc(100% - 14px),transparent 100%);
+    }
+    .links::-webkit-scrollbar{display:none}
+    .links{justify-content:space-between}
+    .links a{padding:12px 7px;font-size:.7rem;letter-spacing:.08em;white-space:nowrap}
+    .hero{padding:36px 0 48px}
+    .portrait{max-width:200px;margin:0 auto;justify-self:center}
+    .hero-text{text-align:center}
+    .actions{justify-content:center}
+    .btn{flex:1 1 140px}
+    .sec{padding:52px 0}
+    .sec-head{margin-bottom:26px}
+    .lede{font-size:1.1rem}
+    .tags{grid-template-columns:1fr 1fr;gap:8px}
+    .tags li{font-size:.92rem;padding:10px 12px}
+    .contact-grid{grid-template-columns:1fr}
+  }
+  @media (max-width:360px){ .tags{grid-template-columns:1fr} }
+</style>
+</head>
+<body>
+
+<nav class="nav" aria-label="Primary">
+  <div class="wrap">
+    <a class="brand" href="#top">George Wang</a>
+    <ul class="links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main>
+  <!-- HERO -->
+  <section class="hero" id="top">
+    <div class="wrap">
+      <div class="hero-text">
+        <p class="eyebrow">Cornell University · Dyson School</p>
+        <h1>George Wang</h1>
+        <p class="title">Applied Economics &amp; Management, Class of 2030 — Investment Banking &amp; Investing</p>
+        <div class="actions">
+          <a class="btn primary" href="resume.pdf" target="_blank" rel="noopener">Résumé</a>
+          <a class="btn" href="#contact">Get in touch</a>
+        </div>
+      </div>
+      <div class="portrait" id="portrait">
+        <img src="profile.jpg" alt="Portrait of George Wang" width="900" height="1049"
+             data-fallbacks="profile.png,profile.jpeg,Profile.jpg,Profile.png,profile.JPG,profile.PNG"
+             onerror="var f=(this.dataset.fallbacks||'').split(',').filter(Boolean);if(f.length){this.dataset.fallbacks=f.slice(1).join(',');this.src=f[0];}else{this.onerror=null;this.parentNode.classList.add('noimg');}">
+        <span class="ph" aria-hidden="true">GW</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="sec" id="about">
+    <div class="wrap">
+      <div class="sec-head"><span class="sec-num">01</span><h2>About</h2></div>
+      <p class="lede">I'm a first-year Applied Economics &amp; Management student at Cornell's Dyson School, originally from Vancouver, and I'm building toward a career in investment banking and investing.</p>
+      <p class="lede">I'm an analyst with the Cornell Alpha Fund, a partner at the student-run angel fund Lantern Ventures, and a senior hedge fund intern at IDWR. Before Cornell, I co-founded VentureLift, a business program that St. George's School acquired, where I now serve as executive advisor.</p>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section class="sec" id="experience">
+    <div class="wrap">
+      <div class="sec-head"><span class="sec-num">02</span><h2>Experience</h2></div>
+      <div class="entries">
+
+        <article class="entry">
+          <div class="when">Dec 2026 – Present<span class="loc">Remote</span></div>
+          <div>
+            <h3 class="org">IDWR Office</h3>
+            <p class="role">Senior Hedge Fund Intern</p>
+            <ul>
+              <li>Conduct primary-source &ldquo;sleuth&rdquo; research for Chuck Gillman's family office, which invests its own capital in micro- and small-cap public companies.</li>
+              <li>Interview brokers, buyers, lenders and former operators by phone to estimate the private-market value of assets held by portfolio companies.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="entry">
+          <div class="when">Nov 2026 – Present<span class="loc">Ithaca, NY</span></div>
+          <div>
+            <h3 class="org"><a href="https://www.lantern.ventures/" target="_blank" rel="noopener">Lantern Ventures (Fund 00)</a></h3>
+            <p class="role">Partner</p>
+            <ul>
+              <li>Identify potential investments across New York State and the Cornell campus for a student-run, angel-stage fund.</li>
+              <li>Help the fund find exceptional founders early, before they raise a pre-seed or seed round.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="entry">
+          <div class="when">Sep 2026 – Present<span class="loc">Ithaca, NY</span></div>
+          <div>
+            <h3 class="org">Cornell Alpha Fund</h3>
+            <p class="role">Analyst</p>
+            <ul>
+              <li>Selected as 1 of 9 recruits from 300+ applicants; completing an intensive 10-week education series.</li>
+              <li>Pitched a food-services stock to the executive board identifying 48.1% upside; author one long/short pitch weekly.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="entry">
+          <div class="when">Sep 2024 – Present<span class="loc">Vancouver, BC</span></div>
+          <div>
+            <h3 class="org">VentureLift Business Program</h3>
+            <p class="role">Executive Advisor; previously Co-Founder, Head of Oversight &amp; Operations</p>
+            <ul>
+              <li>Founded a summer program that hosted 60 students and generated $76K+ in revenue; acquired by St. George's School.</li>
+              <li>Secured 15 guest speakers from Goldman Sachs, McKinsey &amp; Co., Amazon and others; raised $50K for financial aid.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="entry">
+          <div class="when">May 2025 – May 2026<span class="loc">Vancouver, BC</span></div>
+          <div>
+            <h3 class="org">Prosper Vancouver</h3>
+            <p class="role">External Vice Chair</p>
+            <ul>
+              <li>Co-organized Canada's largest student-run business conference: 500+ overnight attendees at Hyatt Vancouver.</li>
+              <li>Raised $30K in sponsorships and recruited 40 speakers and judges, including Deloitte Canada's Chair as keynote.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="entry">
+          <div class="when">Jul 2025 – Sep 2025<span class="loc">San Francisco (Remote)</span></div>
+          <div>
+            <h3 class="org">Alumni Ventures</h3>
+            <p class="role">Extern</p>
+            <ul>
+              <li>Sourced 200+ early-stage startups and logged 120+ target company profiles in Airtable to track the deal pipeline.</li>
+              <li>Authored product due-diligence reports on 3 GenAI apps and an investment brief on BTC treasury companies.</li>
+            </ul>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section class="sec" id="education">
+    <div class="wrap">
+      <div class="sec-head"><span class="sec-num">03</span><h2>Education</h2></div>
+      <div class="entries">
+        <article class="entry">
+          <div class="when">Expected May 2030<span class="loc">Ithaca, NY</span></div>
+          <div>
+            <h3 class="org">Cornell University, SC Johnson College of Business</h3>
+            <p class="role">B.S. Applied Economics &amp; Management — Dyson School</p>
+            <p class="detail">Coursework &amp; activities: Business Management &amp; Organization, Spreadsheet Modeling, Finance Career Catalyst Program.</p>
+          </div>
+        </article>
+        <article class="entry">
+          <div class="when">Sep 2022 – Jun 2026<span class="loc">Vancouver, BC</span></div>
+          <div>
+            <h3 class="org">St. George's School</h3>
+            <p class="role">High School Diploma</p>
+            <p class="detail">97% GPA · SAT 1550 (Math 790, Reading/Writing 760). Debate Captain, Student Council, Varsity Volleyball; Charles Taylor Award for top student contribution to the school.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="sec" id="skills">
+    <div class="wrap">
+      <div class="sec-head"><span class="sec-num">04</span><h2>Skills</h2></div>
+      <p class="group-label">Finance &amp; Tools</p>
+      <ul class="tags">
+        <li>Bloomberg Market Concepts</li>
+        <li>Excel</li>
+        <li>PowerPoint</li>
+        <li>Canva</li>
+        <li>Word</li>
+        <li>Airtable</li>
+        <li>Stock Pitching</li>
+        <li>Due Diligence</li>
+        <li>Deal Sourcing</li>
+        <li>Primary / Expert Research</li>
+      </ul>
+      <p class="group-label">Languages &amp; Communication</p>
+      <ul class="tags">
+        <li>English</li>
+        <li>Mandarin</li>
+        <li><span>French<small>Elementary</small></span></li>
+        <li><span>Debate<small>Canadian National Finalist</small></span></li>
+        <li>Public Speaking</li>
+        <li>Sponsorship &amp; Fundraising</li>
+      </ul>
+      <p class="group-label">Recognition</p>
+      <ul class="tags">
+        <li><span>Top 5<small>Wharton Investment Competition</small></span></li>
+        <li><span>1st Place Case Competition<small>Young Investors Society</small></span></li>
+        <li><span>Top 24 Stock Pitch<small>Young Investors Society</small></span></li>
+        <li><span>FutureFuel (NYSE: FF) Pitch<small>Global Youth Investment Summit</small></span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="sec" id="contact">
+    <div class="wrap">
+      <div class="sec-head"><span class="sec-num">05</span><h2>Contact</h2></div>
+      <p class="lede">I'm always glad to hear from recruiters, bankers and investors. Email is the fastest way to reach me.</p>
+      <div class="contact-grid">
+        <a class="card" href="mailto:kw777@cornell.edu">
+          <span class="k">Email</span>
+          <span class="v">kw777@cornell.edu</span>
+        </a>
+        <a class="card" href="https://www.linkedin.com/in/georgewang318" target="_blank" rel="noopener">
+          <span class="k">LinkedIn</span>
+          <span class="v">in/georgewang318</span>
+        </a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    &copy; <span id="yr">2026</span> George (Kexuan) Wang · Ithaca, NY &amp; Vancouver, BC<br>
+    <a class="top" href="#top">Back to top ↑</a>
+  </div>
+</footer>
+
+<script>
+  // Current year
+  document.getElementById('yr').textContent = new Date().getFullYear();
+
+  // Highlight the nav link for the section on screen
+  (function(){
+    var links = Array.prototype.slice.call(document.querySelectorAll('.links a'));
+    if (!('IntersectionObserver' in window)) return;
+    var map = {};
+    links.forEach(function(a){ map[a.getAttribute('href').slice(1)] = a; });
+    var obs = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if (e.isIntersecting && map[e.target.id]) {
+          links.forEach(function(a){ a.classList.remove('active'); });
+          map[e.target.id].classList.add('active');
+          // keep the active tab visible in the scrollable phone nav
+          var bar = map[e.target.id].closest('.links');
+          if (bar && bar.scrollWidth > bar.clientWidth) {
+            var a = map[e.target.id];
+            bar.scrollTo({left: a.offsetLeft - bar.clientWidth/2 + a.offsetWidth/2, behavior:'smooth'});
+          }
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    Object.keys(map).forEach(function(id){
+      var s = document.getElementById(id); if (s) obs.observe(s);
+    });
+  })();
+</script>
+</body>
+</html>
